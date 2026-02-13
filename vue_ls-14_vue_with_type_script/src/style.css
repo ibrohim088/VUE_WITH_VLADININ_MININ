@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  font-weight: 500;
+  color: #000;
+  text-decoration: none;
+  transition:
+    color 0.2s ease,
+    border-bottom 0.2s ease;
+}
+
+a:hover {
+  color: #535bf2;
+}
+
+/* 👇 активная ссылка */
+a.active {
+  color: #535bf2;
+  font-weight: 600;
+  border-bottom: 2px solid #535bf2;
+}
+
+button {
+  width: fit-content;
+}
+
+h1 {
+  font-size: 2em;
+  line-height: 1.1;
+}
+
+.card {
+  padding: 1em;
+}

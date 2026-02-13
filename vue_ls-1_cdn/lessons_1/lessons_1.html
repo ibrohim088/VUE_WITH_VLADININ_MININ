@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<style>
+  li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+</style>
+
+<body>
+  <div id="app" style="height: 100vh; border: 1px solid #0000002A;" class="container py-2">
+
+    <div class="text-center d-flex justify-content-center flex-column gap-4">
+      <div v-html="myHTML"></div>
+
+      <!-- <div class="card center p-2">
+        <h2 v-text="title"></h2>
+      </div>
+
+      <div class="card center p-2">
+        <h2 v-once>{{ title }}</h2>
+      </div>
+
+      <button class="btn btn-primary" @click="title = 'world hello'">
+        <h2>change</h2>
+      </button> -->
+
+      <div class="form-control">
+        <input type="text" @keyup.enter="addItem" ref="myInput">
+      </div>
+
+      <ul class="list" v-if="array.length !== 0">
+        <!-- <li v-for="(value, key) in person" class="list-item">
+          <strong>{{ key }}:</strong> {{ value }}
+        </li> -->
+
+        <li style="cursor: pointer;" class="list-item" v-for="(item, i) in array" :key="item" @click="remove(i), log(item)">
+          <strong>{{ item }}</strong>&nbsp;
+          <input type="text" @click.stop>
+        </li>
+      </ul>
+
+      <h2 v-else>Элементов нет</h2>
+    </div>
+
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/vue@3/dist/vue.global.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="./lessons_1.js"></script>
+</body>
+
+</html>
